@@ -26,7 +26,7 @@ public class Main11 {
 
 
 
-                Day11Solver solver = new Day11Solver(2026, InputLoader.load(2026,10));
+                Day11Solver solver = new Day11Solver(2026, InputLoader.load(2026,11));
                 solver.printSolution(); //4197096330 too low
     }
 
