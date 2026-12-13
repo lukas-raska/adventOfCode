@@ -18,4 +18,15 @@ public class InputLoader {
             throw new RuntimeException(e);
         }
     }
+
+    public static String loadString(int year, int day){
+
+        Path filePath = Path.of("src/main/resources/" + year + "/input_" + year + "_" + day + ".txt");
+
+        try {
+            return Files.readString(filePath);
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }
+    }
 }
