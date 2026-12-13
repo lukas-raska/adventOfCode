@@ -9,7 +9,7 @@ import java.util.function.BinaryOperator;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-public class Day6Solver implements Solver<Long, Long> {
+public class Day6Solver implements Solver {
 
     private final List<String> puzzleInput;
 
@@ -58,14 +58,16 @@ public class Day6Solver implements Solver<Long, Long> {
     }
 
 
-    public Long part1() {
-        return parseToEquations(puzzleInput).stream()
+    public String part1() {
+
+        long result = parseToEquations(puzzleInput).stream()
                 .mapToLong(Equation::solve)
                 .sum();
 
+        return String.valueOf(result);
     }
 
-    public Long part2() {
+    public String part2() {
 
         long grandTotal = 0;
         char operator = puzzleInput.getLast().charAt(0);
@@ -92,7 +94,7 @@ public class Day6Solver implements Solver<Long, Long> {
                 grandTotal += new Equation(operator, equationMembers).solve();
             }
         }
-        return grandTotal;
+        return String.valueOf(grandTotal);
     }
 
 }

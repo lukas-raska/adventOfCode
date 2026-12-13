@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-public class Day9Solver implements Solver<Long, Integer> {
+public class Day9Solver implements Solver {
 
     enum Direction {
 
@@ -60,7 +60,7 @@ public class Day9Solver implements Solver<Long, Integer> {
 
 
     @Override
-    public Long part1() {
+    public String part1() {
         final int rows = this.board.length;
         final int cols = this.board[0].length;
         boolean changed;
@@ -82,13 +82,13 @@ public class Day9Solver implements Solver<Long, Integer> {
         }
         while (changed);
 
-        return countPrintTime();
+        return String.valueOf(countPrintTime());
 
     }
 
     @Override
-    public Integer part2() {
-        return 0;
+    public String part2() {
+        return "";
     }
 
     private long countPrintTime() {

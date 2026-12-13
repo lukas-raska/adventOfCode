@@ -5,7 +5,7 @@ import common.Solver;
 import java.util.*;
 import java.util.stream.Collectors;
 
-public class Day8Solver implements Solver<Long, Long> {
+public class Day8Solver implements Solver {
 
     record Point(int x, int y, int z) {
 
@@ -85,7 +85,7 @@ public class Day8Solver implements Solver<Long, Long> {
     }
 
     @Override
-    public Long part1() {
+    public String part1() {
         int possibleConnections = 1000;
         Set<Distance> usedConnections = new HashSet<>();
         int distanceIndex = 0;
@@ -107,11 +107,11 @@ public class Day8Solver implements Solver<Long, Long> {
                 .limit(3)
                 .reduce(1, (n1, n2) -> n1 * n2);
 
-        return result;
+        return String.valueOf(result);
     }
 
     @Override
-    public Long part2() {
+    public String part2() {
         resetCircuits();
         int distanceIndex = 0;
         Distance last = distances.getFirst();
@@ -127,7 +127,9 @@ public class Day8Solver implements Solver<Long, Long> {
             }
         }
 
-        return (long) last.start().x() * last.end().x();
+        int result = last.start().x() * last.end().x();
+
+        return String.valueOf(result);
     }
 
     private void resetCircuits() {

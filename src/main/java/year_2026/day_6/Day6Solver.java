@@ -4,7 +4,7 @@ import common.Solver;
 
 import java.util.*;
 
-public class Day6Solver implements Solver<Integer, String> {
+public class Day6Solver implements Solver {
 
 
     private final Map<Integer, List<Integer>> lightsMap;
@@ -14,13 +14,13 @@ public class Day6Solver implements Solver<Integer, String> {
         for (String line : data) {
             updateLightConnectionsMap(line);
         }
-            }
+    }
 
     @Override
-    public Integer part1() {
-        int [][]grid = createGrid(getCorners()[0],true);
+    public String part1() {
+        int[][] grid = createGrid(getCorners()[0], true);
         int n = grid.length / 2;
-        return grid[n][n];
+        return String.valueOf(grid[n][n]);
     }
 
     @Override

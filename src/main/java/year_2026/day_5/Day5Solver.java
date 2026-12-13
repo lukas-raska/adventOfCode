@@ -117,7 +117,7 @@ record Button(ButtonType type, int... args) {
 }
 
 
-public class Day5Solver implements Solver<Integer, Integer> {
+public class Day5Solver implements Solver {
     private final List<Button> buttons;
 
     public Day5Solver(String data) {
@@ -131,7 +131,7 @@ public class Day5Solver implements Solver<Integer, Integer> {
 
 
     @Override
-    public Integer part1() {
+    public String part1() {
 
         Set<Integer> results = new HashSet<>();
         int n = buttons.size();
@@ -147,12 +147,14 @@ public class Day5Solver implements Solver<Integer, Integer> {
             }
         }
 
-        return results.stream()
+        int result = results.stream()
                 .reduce(0, Integer::sum);
+
+        return String.valueOf(result);
     }
 
 
-    public int handleButtonCombination(Button... buttons) {
+    private int handleButtonCombination(Button... buttons) {
 
         String display = "0";
         for (Button btn : buttons) {
@@ -164,7 +166,7 @@ public class Day5Solver implements Solver<Integer, Integer> {
 
 
     @Override
-    public Integer part2() {
+    public String part2() {
 
         String displayed;
         Set<String> numbers = new HashSet<>(Set.of("0"));
@@ -181,8 +183,10 @@ public class Day5Solver implements Solver<Integer, Integer> {
             }
         }
 
-        return numbers.stream()
+        int result = numbers.stream()
                 .mapToInt(Integer::parseInt)
                 .reduce(0, Integer::sum);
+
+        return String.valueOf(result);
     }
 }

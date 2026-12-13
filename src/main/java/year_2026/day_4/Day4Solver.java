@@ -4,22 +4,32 @@ import common.Solver;
 
 import java.util.List;
 
-public class Day4Solver implements Solver<Integer,Integer> {
+public class Day4Solver implements Solver {
 
     private final List<String> barcodes;
 
-    public Day4Solver(List<String>data){
+    public Day4Solver(List<String> data) {
         this.barcodes = data;
-    }
-    @Override
-    public Integer part1() {
-        return barcodes.stream().mapToInt(this::getMinRepairCost).sum();
     }
 
     @Override
-    public Integer part2() {
-        String joinedBarcodes = this.barcodes.stream().reduce("", String::concat);
-        return getMinRepairCost(joinedBarcodes);
+    public String part1() {
+
+        int result = barcodes.stream()
+                .mapToInt(this::getMinRepairCost)
+                .sum();
+
+        return String.valueOf(result);
+    }
+
+    @Override
+    public String part2() {
+
+        String joinedBarcodes = this.barcodes.stream()
+                .reduce("", String::concat);
+        int result = getMinRepairCost(joinedBarcodes);
+
+        return String.valueOf(result);
     }
 
     public int getMinRepairCost(String barcode) {
@@ -50,7 +60,8 @@ public class Day4Solver implements Solver<Integer,Integer> {
         return barcode.length();
     }
 
-    String[] splitByLength(String barcode, int instructionLength) {
+    String[] splitByLength(String barcode,
+                           int instructionLength) {
 
         int partsCnt = (int) Math.ceil((double) barcode.length() / instructionLength);
         String[] parts = new String[partsCnt];
@@ -68,7 +79,8 @@ public class Day4Solver implements Solver<Integer,Integer> {
         return parts;
     }
 
-    private boolean matches(String part1, String part2) {
+    private boolean matches(String part1,
+                            String part2) {
         if (part1.length() != part2.length()) {
             throw new IllegalArgumentException("Lengths of parts must be equal: %s, %s ".formatted(part1, part2));
         }

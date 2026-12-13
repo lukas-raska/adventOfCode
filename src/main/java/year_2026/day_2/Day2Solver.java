@@ -7,7 +7,7 @@ import java.util.Map;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-public class Day2Solver implements Solver<Long, Long> {
+public class Day2Solver implements Solver {
 
     private final static String PATTERN = "roygbv";
 
@@ -18,7 +18,7 @@ public class Day2Solver implements Solver<Long, Long> {
     }
 
     @Override
-    public Long part1() {
+    public String part1() {
         long totalDistance = 0;
         int currentPosition = 0;
         for (char next : program.toCharArray()) {
@@ -32,11 +32,11 @@ public class Day2Solver implements Solver<Long, Long> {
             }
             currentPosition = nextPos;
         }
-        return totalDistance;
+        return String.valueOf(totalDistance);
     }
 
     @Override
-    public Long part2() {
+    public String part2() {
         long totalDistance = 0;
         int roundDistance = PATTERN.length();
 
@@ -67,6 +67,6 @@ public class Day2Solver implements Solver<Long, Long> {
             }
         }
 
-        return totalDistance;
+        return String.valueOf(totalDistance);
     }
 }

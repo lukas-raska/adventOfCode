@@ -4,7 +4,7 @@ import common.Solver;
 
 import java.util.List;
 
-public class Day11Solver implements Solver<String, String> {
+public class Day11Solver implements Solver{
 
     private long acc;
     private final List<long[]> commands;

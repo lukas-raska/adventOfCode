@@ -25,10 +25,10 @@ public class Main7 {
                 .^.^.^.^.^...^.
                 ...............""";
 
-        Solver<Integer,Long> testSolver = new Day7Solver(testData.lines().toList());
+        Solver testSolver = new Day7Solver(testData.lines().toList());
         testSolver.printSolution();
 
-        Solver<Integer, Long> solver = new Day7Solver(InputLoader.load(2025,7));
+        Solver solver = new Day7Solver(InputLoader.load(2025,7));
         solver.printSolution();
     }
 }

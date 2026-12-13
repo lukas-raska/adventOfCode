@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
 
-public class Day11Solver implements Solver<Long, Long> {
+public class Day11Solver implements Solver{
 
     private final Map<String, String[]> connectionsMap;
     private final static String START_DEVICE = "you";
@@ -23,8 +23,8 @@ public class Day11Solver implements Solver<Long, Long> {
     }
 
     @Override
-    public Long part1() {
-        return getPathsCount(START_DEVICE, TARGET_DEVICE);
+    public String part1() {
+        return String.valueOf(getPathsCount(START_DEVICE, TARGET_DEVICE));
     }
 
 
@@ -68,7 +68,7 @@ public class Day11Solver implements Solver<Long, Long> {
     }
 
     @Override
-    public Long part2() {
+    public String part2() {
         //svr-dac
         long svrDacCount = getPathsCount("svr", "dac");
         //svr-fft
@@ -87,7 +87,7 @@ public class Day11Solver implements Solver<Long, Long> {
         //svr-dac-fft-out
         long svr_dac_fft_out_paths = svrDacCount * dacFftCount * fftOutCount;
 
-        return svr_dac_fft_out_paths + svr_fft_dac_out_paths;
+        return String.valueOf(svr_dac_fft_out_paths + svr_fft_dac_out_paths);
     }
 
 

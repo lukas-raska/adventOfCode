@@ -8,7 +8,7 @@ import java.util.Map;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-public class Day1Solver implements Solver<Integer, Integer> {
+public class Day1Solver implements Solver {
 
     private final List<Integer> idList;
 
@@ -19,8 +19,9 @@ public class Day1Solver implements Solver<Integer, Integer> {
     }
 
     @Override
-    public Integer part1() {
-        return this.idList.stream()
+    public String part1() {
+
+        int result = this.idList.stream()
                 .collect(Collectors.groupingBy(
                         Function.identity(),
                         Collectors.counting()))
@@ -29,11 +30,13 @@ public class Day1Solver implements Solver<Integer, Integer> {
                 .limit(3)
                 .map(Map.Entry::getKey)
                 .reduce(1, (a, b) -> a * b);
+
+        return String.valueOf(result);
     }
 
     @Override
-    public Integer part2() {
-        return this.idList.stream()
+    public String part2() {
+        int result = this.idList.stream()
                 .collect(Collectors.groupingBy(
                         Function.identity(),
                         Collectors.counting()))
@@ -42,5 +45,7 @@ public class Day1Solver implements Solver<Integer, Integer> {
                 .limit(3)
                 .map(Map.Entry::getKey)
                 .reduce(1, (a, b) -> a * b);
+
+        return String.valueOf(result);
     }
 }

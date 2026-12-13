@@ -7,7 +7,7 @@ public class Main8 {
 
     public static void main(String[] args) {
 
-        Solver<Long, Long> solver = new Day8Solver(InputLoader.load(2025, 8));
+        Solver solver = new Day8Solver(InputLoader.load(2025, 8));
         solver.printSolution();
     }
 }

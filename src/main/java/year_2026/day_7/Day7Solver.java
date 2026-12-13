@@ -9,7 +9,7 @@ import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-public class Day7Solver implements Solver<String, String> {
+public class Day7Solver implements Solver{
 
     private final static Pattern IS_AT = Pattern.compile("([A-Z]+) is at (\\d+),(\\d+)");
     private final static Pattern IS_FROM = Pattern.compile("([A-Z]+) is ([+-]\\d+),([+-]\\d+) from ([A-Z]+)");

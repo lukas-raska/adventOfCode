@@ -5,7 +5,7 @@ import common.Solver;
 import java.util.*;
 import java.util.stream.Collectors;
 
-public class Day9Solver implements Solver<Long, Long> {
+public class Day9Solver implements Solver {
 
     private final List<Point> corners;
     private List<Point> edges;
@@ -21,7 +21,7 @@ public class Day9Solver implements Solver<Long, Long> {
     }
 
     @Override
-    public Long part1() {
+    public String part1() {
         long maxArea = 0;
         for (int i = 0; i < corners.size() - 1; i++) {
             for (int j = i + 1; j < corners.size(); j++) {
@@ -29,7 +29,7 @@ public class Day9Solver implements Solver<Long, Long> {
                 maxArea = Math.max(area, maxArea);
             }
         }
-        return maxArea;
+        return String.valueOf(maxArea);
     }
 
     private long getArea(Point a,
@@ -40,7 +40,7 @@ public class Day9Solver implements Solver<Long, Long> {
     }
 
     @Override
-    public Long part2() {
+    public String part2() {
         this.edges = getDefinedEdges();
         long maxArea = 0;
         for (Point first : corners) {
@@ -65,7 +65,7 @@ public class Day9Solver implements Solver<Long, Long> {
             }
         }
 
-        return maxArea;
+        return String.valueOf(maxArea);
     }
 
     private boolean noCornersInArea(int minRow,

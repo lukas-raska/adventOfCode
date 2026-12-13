@@ -7,7 +7,7 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
 
-public class Day10Solver implements Solver<String, String> {
+public class Day10Solver implements Solver{
 
     private final static char PATH = '.';
     private final static char CRYSTAL = '#';

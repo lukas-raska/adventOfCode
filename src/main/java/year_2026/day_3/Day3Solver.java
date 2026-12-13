@@ -4,7 +4,7 @@ import common.Solver;
 
 import java.util.List;
 
-public class Day3Solver implements Solver<Integer, Integer> {
+public class Day3Solver implements Solver {
 
     private final static char TREE = '#';
     private final char[][] grid;
@@ -14,7 +14,7 @@ public class Day3Solver implements Solver<Integer, Integer> {
     }
 
     @Override
-    public Integer part1() {
+    public String part1() {
 
         int rows = this.grid.length;
         int cols = this.grid[0].length;
@@ -32,11 +32,11 @@ public class Day3Solver implements Solver<Integer, Integer> {
             }
         }
 
-        return squaresCnt;
+        return String.valueOf(squaresCnt);
     }
 
     @Override
-    public Integer part2() {
+    public String part2() {
 
         int rows = this.grid.length;
         int cols = this.grid[0].length;
@@ -59,7 +59,7 @@ public class Day3Solver implements Solver<Integer, Integer> {
             }
         }
 
-        return squaresCnt;
+        return String.valueOf(squaresCnt);
     }
 
     private char[][] parseGrid(List<String> data) {

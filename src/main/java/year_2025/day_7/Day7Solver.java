@@ -4,7 +4,7 @@ import common.Solver;
 
 import java.util.*;
 
-public class Day7Solver implements Solver<Integer, Long> {
+public class Day7Solver implements Solver {
 
     private final List<String> diagram;
 
@@ -18,7 +18,7 @@ public class Day7Solver implements Solver<Integer, Long> {
     }
 
     @Override
-    public Integer part1() {
+    public String part1() {
         int splitCnt = 0;
         final Set<Integer> beamIndices = new HashSet<>(List.of(diagram.getFirst().indexOf('S')));
         for (int row = 1; row < diagram.size(); row++) {
@@ -45,11 +45,11 @@ public class Day7Solver implements Solver<Integer, Long> {
             beamIndices.removeAll(indicesToRemove);
             beamIndices.addAll(indicesToAdd);
         }
-        return splitCnt;
+        return String.valueOf(splitCnt);
     }
 
     @Override
-    public Long part2() {
+    public String part2() {
         long result = 0;
         int startIndex = diagram.getFirst().indexOf('S');
         long[] beamPathsCounts = new long[diagram.getFirst().length()];
@@ -60,7 +60,7 @@ public class Day7Solver implements Solver<Integer, Long> {
         for (long beamPathsCount : beamPathsCounts) {
             result += beamPathsCount;
         }
-        return result;
+        return String.valueOf(result);
     }
 
 

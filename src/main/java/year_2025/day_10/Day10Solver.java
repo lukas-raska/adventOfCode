@@ -4,7 +4,7 @@ import common.Solver;
 
 import java.util.*;
 
-public class Day10Solver implements Solver<Integer, Integer> {
+public class Day10Solver implements Solver{
 
     private final Machine[] machines;
 
@@ -55,15 +55,17 @@ public class Day10Solver implements Solver<Integer, Integer> {
     }
 
     @Override
-    public Integer part1() {
-        return Arrays.stream(machines)
+    public String part1() {
+
+        int result = Arrays.stream(machines)
                 .mapToInt(this::countSteps)
                 .sum();
 
+        return String.valueOf(result);
     }
 
 
-    public int minSteps(Machine machine) {
+    private int minSteps(Machine machine) {
         int[] start = new int[machine.joltage().length];
         int[] target = machine.joltage();
         int steps = 0;
@@ -114,22 +116,12 @@ public class Day10Solver implements Solver<Integer, Integer> {
         throw new IllegalStateException("Unreachable target: " + Arrays.toString(target));
     }
 
-    private int[] applyButton(int[] state,
-                              int[] btn) {
-        int[] updated = Arrays.copyOf(state, state.length);
-        for (int idx : btn) {
-            updated[idx]++;
-        }
-        return updated;
-    }
-
-
     @Override
-    public Integer part2() {
+    public String part2() {
         int sum = 0;
         for (Machine machine : machines) {
             sum += minSteps(machine);
         }
-        return sum;
+        return String.valueOf(sum);
     }
 }

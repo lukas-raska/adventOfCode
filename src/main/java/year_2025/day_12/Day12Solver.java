@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
-public class Day12Solver implements Solver<Long, Long> {
+public class Day12Solver implements Solver {
 
     private final List<String[]> presents;
     private final List<Region> regions;
@@ -44,7 +44,7 @@ public class Day12Solver implements Solver<Long, Long> {
 
 
     @Override
-    public Long part1() {
+    public String part1() {
 
         int[] presentAreas = presents.stream()
                 .mapToInt(this::getPresentArea)
@@ -63,12 +63,12 @@ public class Day12Solver implements Solver<Long, Long> {
                 validCnt++;
             }
         }
-        return validCnt;
+        return String.valueOf(validCnt);
     }
 
     @Override
-    public Long part2() {
-        return 0L;
+    public String part2() {
+        return "";
     }
 
     private int getPresentArea(String[] present) {
