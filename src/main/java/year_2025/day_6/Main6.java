@@ -1,6 +1,6 @@
 package year_2025.day_6;
 
-import common.utils.InputLoader;
+import shared.utils.InputLoader;
 
 import java.io.IOException;
 

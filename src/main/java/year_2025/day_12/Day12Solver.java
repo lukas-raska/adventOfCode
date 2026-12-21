@@ -1,6 +1,6 @@
 package year_2025.day_12;
 
-import common.Solver;
+import shared.Solver;
 
 import java.util.ArrayList;
 import java.util.Arrays;

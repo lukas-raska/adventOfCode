@@ -1,6 +1,6 @@
 package year_2025.day_11;
 
-import common.Solver;
+import shared.Solver;
 
 import java.util.HashMap;
 import java.util.List;

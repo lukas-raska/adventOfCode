@@ -1,6 +1,6 @@
 package year_2026.day_1;
 
-import common.Solver;
+import shared.Solver;
 
 import java.util.Comparator;
 import java.util.List;

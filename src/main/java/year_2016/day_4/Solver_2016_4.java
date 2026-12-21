@@ -1,6 +1,6 @@
 package year_2016.day_4;
 
-import common.Solver;
+import shared.Solver;
 
 import java.util.Comparator;
 import java.util.HashMap;

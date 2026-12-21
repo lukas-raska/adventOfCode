@@ -1,6 +1,6 @@
 package year_2026.day_10;
 
-import common.Solver;
+import shared.Solver;
 
 import java.util.ArrayList;
 import java.util.LinkedList;

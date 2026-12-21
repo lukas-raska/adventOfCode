@@ -1,6 +1,6 @@
 package year_2015.day_13;
 
-import common.utils.MathUtils;
+import shared.utils.MathUtils;
 
 import java.util.List;
 

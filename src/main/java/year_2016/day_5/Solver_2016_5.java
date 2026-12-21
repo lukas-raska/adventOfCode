@@ -1,6 +1,6 @@
 package year_2016.day_5;
 
-import common.Solver;
+import shared.Solver;
 
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;

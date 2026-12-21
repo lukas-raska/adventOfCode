@@ -1,6 +1,6 @@
 package year_2026.day_5;
 
-import common.utils.InputLoader;
+import shared.utils.InputLoader;
 
 public class Main5 {
 

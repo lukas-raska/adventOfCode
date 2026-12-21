@@ -1,6 +1,6 @@
 package year_2025.day_12;
 
-import common.utils.InputLoader;
+import shared.utils.InputLoader;
 
 public class Main12 {
 

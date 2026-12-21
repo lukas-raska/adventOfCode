@@ -1,6 +1,6 @@
 package year_2015.day_1;
 
-import common.Solver;
+import shared.Solver;
 
 public class Solver_2015_1 implements Solver {
 

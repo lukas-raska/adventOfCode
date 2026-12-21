@@ -1,4 +1,4 @@
-package common.utils;
+package shared.utils;
 
 import java.io.IOException;
 import java.nio.file.Files;

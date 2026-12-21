@@ -1,4 +1,4 @@
-package common.utils;
+package shared.utils;
 
 import java.util.ArrayList;
 import java.util.Collections;

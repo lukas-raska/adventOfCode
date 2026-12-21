@@ -1,6 +1,6 @@
 package year_2025.day_10;
 
-import common.utils.InputLoader;
+import shared.utils.InputLoader;
 
 import java.util.Scanner;
 

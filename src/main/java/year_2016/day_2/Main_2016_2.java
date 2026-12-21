@@ -1,7 +1,7 @@
 package year_2016.day_2;
 
-import common.Solver;
-import common.utils.InputLoader;
+import shared.Solver;
+import shared.utils.InputLoader;
 
 public class Main_2016_2 {
 

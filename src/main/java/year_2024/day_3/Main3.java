@@ -1,6 +1,6 @@
 package year_2024.day_3;
 
-import common.utils.InputLoader;
+import shared.utils.InputLoader;
 
 import java.util.stream.Collectors;
 

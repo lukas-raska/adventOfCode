@@ -1,6 +1,6 @@
 package year_2025.day_9;
 
-import common.Solver;
+import shared.Solver;
 
 import java.util.*;
 import java.util.stream.Collectors;

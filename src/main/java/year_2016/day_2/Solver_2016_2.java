@@ -1,6 +1,6 @@
 package year_2016.day_2;
 
-import common.Solver;
+import shared.Solver;
 
 import java.util.List;
 
